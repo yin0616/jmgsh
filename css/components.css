@@ -1,0 +1,5 @@
+.announcements, .schedules, .admissions, .experiences { position: relative; background: var(--color-surface); border: 1px solid var(--color-border); border-top: 3px solid var(--color-primary); padding: 24px; box-shadow: var(--shadow-sm); }
+.announcements h2, .schedules h2, .admissions h2, .experiences h2 { display: flex; align-items: baseline; gap: 12px; margin-bottom: 18px; color: var(--color-ink); font-size: 1.22rem; }
+.announcements h2::before, .schedules h2::before, .admissions h2::before, .experiences h2::before { width: 11px; height: 11px; content: ""; background: var(--color-primary); border: 1px solid var(--color-primary-dark); }
+.search { position: relative; min-height: 150px; padding: 28px; background: #ffe16a; border: 1px solid #d9ba37; border-radius: 5px; box-shadow: 5px 5px 0 #e8d793; }
+.search:empty::after { display: block; color: var(--color-primary-dark); content: "搜尋校系、科系或關鍵字"; font-size: 1.05rem; font-weight: 800; }

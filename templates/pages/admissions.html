@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校系探索｜特殊選才資訊平台</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admissions.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="site-brand" href="../../index.html">特殊選才</a>
+            <div class="header-actions"><a href="login.html">登入</a></div>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="主要導覽">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../../index.html">首頁</a></li>
+                <li><a href="admissions.html" aria-current="page">校系探索</a></li>
+                <li><a href="schedules.html">招生時程</a></li>
+                <li><a href="experiences.html">經驗分享</a></li>
+                <li><a href="guide.html">特選指南</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container admissions-page">
+        <div class="page-intro">
+            <div>
+                <p class="page-kicker">Explore departments</p>
+                <h1>校系探索</h1>
+            </div>
+            <p>從自己的興趣與專長出發，找到適合你的特殊選才機會。</p>
+        </div>
+
+        <form class="admission-search" action="admissions.html" method="get">
+            <div class="search-row">
+                <label class="sr-only" for="keyword">搜尋校系或關鍵字</label>
+                <input class="search-input" id="keyword" name="keyword" type="search" placeholder="搜尋學校、科系或關鍵字">
+                <button class="search-button" type="submit">開始搜尋</button>
+            </div>
+            <div class="filter-row">
+                <label>
+                    <span class="sr-only">地區</span>
+                    <select class="filter-select" name="region">
+                        <option value="">所有地區</option>
+                        <option>北部</option>
+                        <option>中部</option>
+                        <option>南部</option>
+                        <option>東部與離島</option>
+                    </select>
+                </label>
+                <label>
+                    <span class="sr-only">領域</span>
+                    <select class="filter-select" name="field">
+                        <option value="">所有領域</option>
+                        <option>人文與社會</option>
+                        <option>藝術與設計</option>
+                        <option>理工與資訊</option>
+                        <option>醫學與生命科學</option>
+                    </select>
+                </label>
+                <label>
+                    <span class="sr-only">招生年度</span>
+                    <select class="filter-select" name="year">
+                        <option value="">招生年度</option>
+                        <option>115 學年度</option>
+                        <option>114 學年度</option>
+                    </select>
+                </label>
+            </div>
+        </form>
+
+        <div class="results-toolbar">
+            <h2>推薦校系</h2>
+            <span class="result-count">共 24 個校系</span>
+        </div>
+
+        <section id="admission-list" class="admission-list" aria-label="校系搜尋結果">
+            <article class="admission-card">
+                <div class="card-meta"><span class="card-tag">藝術與設計</span><span>115 學年度</span></div>
+                <h3>國立臺灣藝術大學</h3>
+                <p class="department">設計學系｜視覺傳達設計組</p>
+                <div class="card-details"><span>名額 2 名</span><span>新北市</span></div>
+                <a class="card-link" href="admissions.html">查看招生資訊</a>
+            </article>
+            <article class="admission-card">
+                <div class="card-meta"><span class="card-tag">人文與社會</span><span>115 學年度</span></div>
+                <h3>國立政治大學</h3>
+                <p class="department">傳播學院｜數位內容與科技組</p>
+                <div class="card-details"><span>名額 3 名</span><span>臺北市</span></div>
+                <a class="card-link" href="admissions.html">查看招生資訊</a>
+            </article>
+            <article class="admission-card">
+                <div class="card-meta"><span class="card-tag">理工與資訊</span><span>115 學年度</span></div>
+                <h3>國立臺灣大學</h3>
+                <p class="department">電機工程學系｜資訊組</p>
+                <div class="card-details"><span>名額 1 名</span><span>臺北市</span></div>
+                <a class="card-link" href="admissions.html">查看招生資訊</a>
+            </article>
+            <article class="admission-card">
+                <div class="card-meta"><span class="card-tag">醫學與生命科學</span><span>115 學年度</span></div>
+                <h3>長庚大學</h3>
+                <p class="department">生物醫學系｜跨域人才組</p>
+                <div class="card-details"><span>名額 2 名</span><span>桃園市</span></div>
+                <a class="card-link" href="admissions.html">查看招生資訊</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container">臺北市立景美女子高級中學</div></footer>
+    <script type="module" src="../../js/admission.js"></script>
+</body>
+</html>

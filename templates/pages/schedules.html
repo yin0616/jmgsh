@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>招生時程｜特殊選才資訊平台</title>
+    <link rel="stylesheet" href="../../css/variables.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admissions.css">
+    <link rel="stylesheet" href="../../css/schedules.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="site-brand" href="../../index.html">特殊選才</a>
+            <div class="header-actions"><a href="login.html">登入</a></div>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="主要導覽">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../../index.html">首頁</a></li>
+                <li><a href="admissions.html">校系探索</a></li>
+                <li><a href="schedules.html" aria-current="page">招生時程</a></li>
+                <li><a href="experiences.html">經驗分享</a></li>
+                <li><a href="guide.html">特選指南</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container schedules-page">
+        <div class="page-intro">
+            <div>
+                <p class="page-kicker">Important dates</p>
+                <h1>招生時程</h1>
+            </div>
+            <p>把重要日期整理在一起，提前規劃每一個準備階段。</p>
+        </div>
+
+        <section class="schedule-tools" aria-label="招生年度選擇">
+            <p id="schedule-year-label">115 學年度特殊選才日程</p>
+            <label>
+                <span class="sr-only">選擇招生年度</span>
+                <select class="year-select" name="year">
+                    <option value="115">115 學年度</option>
+                    <option value="114">114 學年度</option>
+                </select>
+            </label>
+        </section>
+
+        <div id="schedule-content"></div>
+    </main>
+
+    <footer class="site-footer"><div class="container">臺北市立景美女子高級中學</div></footer>
+    <script type="module" src="../../js/schedules.js"></script>
+</body>
+</html>

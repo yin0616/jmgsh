@@ -1,0 +1,8 @@
+main.container > h1 { position: relative; max-width: 620px; margin-bottom: 34px; color: var(--color-ink); font-size: clamp(2rem, 5vw, 3.35rem); font-weight: 900; letter-spacing: .08em; line-height: 1.25; }
+main.container > h1::after { display: block; width: 86px; height: 10px; margin-top: 12px; content: ""; background: var(--color-primary); }
+.home-overview { display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; margin-top: 48px; }
+.admissions, .experiences { margin-top: 24px; }
+@media (max-width: 700px) {
+    .home-overview { grid-template-columns: 1fr; gap: 18px; margin-top: 34px; }
+    .announcements, .schedules, .admissions, .experiences { padding: 20px; }
+}
