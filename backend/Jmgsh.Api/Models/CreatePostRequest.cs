@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace Jmgsh.Api.Models;
 
-public sealed class CreateForumPostRequest
+public sealed class CreatePostRequest
 {
     [Required]
     [StringLength(120, MinimumLength = 2)]

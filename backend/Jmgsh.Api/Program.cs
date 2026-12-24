@@ -22,7 +22,7 @@ builder.Services.AddCors(options =>
         .AllowAnyMethod());
 });
 
-builder.Services.AddSingleton<IForumPostService, InMemoryForumPostService>();
+builder.Services.AddSingleton<IForumService, ForumService>();
 
 var app = builder.Build();
 

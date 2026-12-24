@@ -1,6 +1,6 @@
 namespace Jmgsh.Api.Models;
 
-public sealed class ForumPost
+public sealed class Post
 {
     public int Id { get; init; }
     public required string Title { get; init; }

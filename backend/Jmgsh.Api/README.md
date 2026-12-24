@@ -11,6 +11,6 @@ dotnet run
 啟動後開啟：
 
 - Swagger UI：`http://localhost:5000/swagger`
-- 文章列表：`http://localhost:5000/api/posts`
+- 文章列表：`http://localhost:5000/api/forum`
 
 目前使用記憶體假資料，重啟 API 後資料會恢復。之後再接 PostgreSQL 和登入。

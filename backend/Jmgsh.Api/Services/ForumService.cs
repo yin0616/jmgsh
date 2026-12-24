@@ -2,11 +2,11 @@ using Jmgsh.Api.Models;
 
 namespace Jmgsh.Api.Services;
 
-public sealed class InMemoryForumPostService : IForumPostService
+public sealed class ForumService : IForumService
 {
-    private readonly List<ForumPost> _posts =
+    private readonly List<Post> _posts =
     [
-        new ForumPost
+        new Post
         {
             Id = 1,
             Title = "特殊選才備審資料怎麼準備？",
@@ -16,7 +16,7 @@ public sealed class InMemoryForumPostService : IForumPostService
             CreatedAt = DateTimeOffset.UtcNow.AddDays(-2),
             ReplyCount = 6
         },
-        new ForumPost
+        new Post
         {
             Id = 2,
             Title = "面試前一週的準備方式分享",
@@ -31,7 +31,7 @@ public sealed class InMemoryForumPostService : IForumPostService
     private readonly object _lock = new();
     private int _nextId = 3;
 
-    public IReadOnlyList<ForumPost> GetAll(string? category = null)
+    public IReadOnlyList<Post> GetAll(string? category = null)
     {
         lock (_lock)
         {
@@ -49,7 +49,7 @@ public sealed class InMemoryForumPostService : IForumPostService
         }
     }
 
-    public ForumPost? GetById(int id)
+    public Post? GetById(int id)
     {
         lock (_lock)
         {
@@ -57,11 +57,11 @@ public sealed class InMemoryForumPostService : IForumPostService
         }
     }
 
-    public ForumPost Create(CreateForumPostRequest request)
+    public Post Create(CreatePostRequest request)
     {
         lock (_lock)
         {
-            var post = new ForumPost
+            var post = new Post
             {
                 Id = _nextId++,
                 Title = request.Title.Trim(),
