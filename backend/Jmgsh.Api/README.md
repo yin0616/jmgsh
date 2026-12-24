@@ -13,4 +13,4 @@ dotnet run
 - Swagger UI：`http://localhost:5000/swagger`
 - 文章列表：`http://localhost:5000/api/forum`
 
-目前使用記憶體假資料，重啟 API 後資料會恢復。之後再接 PostgreSQL 和登入。
+目前只提供讀取文章列表和單篇文章，使用記憶體假資料，重啟 API 後資料會恢復。之後再接 PostgreSQL 和登入。

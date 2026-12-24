@@ -21,10 +21,4 @@ public sealed class ForumController(IForumService forumService) : ControllerBase
         return post is null ? NotFound() : Ok(post);
     }
 
-    [HttpPost]
-    public ActionResult<Post> Create(CreatePostRequest request)
-    {
-        var post = forumService.Create(request);
-        return CreatedAtAction(nameof(GetById), new { id = post.Id }, post);
-    }
 }

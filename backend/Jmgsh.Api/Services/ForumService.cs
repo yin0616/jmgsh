@@ -29,8 +29,6 @@ public sealed class ForumService : IForumService
     ];
 
     private readonly object _lock = new();
-    private int _nextId = 3;
-
     public IReadOnlyList<Post> GetAll(string? category = null)
     {
         lock (_lock)
@@ -57,23 +55,4 @@ public sealed class ForumService : IForumService
         }
     }
 
-    public Post Create(CreatePostRequest request)
-    {
-        lock (_lock)
-        {
-            var post = new Post
-            {
-                Id = _nextId++,
-                Title = request.Title.Trim(),
-                Content = request.Content.Trim(),
-                Category = request.Category.Trim(),
-                Author = request.Author.Trim(),
-                CreatedAt = DateTimeOffset.UtcNow,
-                ReplyCount = 0
-            };
-
-            _posts.Add(post);
-            return post;
-        }
-    }
 }
