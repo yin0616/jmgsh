@@ -32,15 +32,17 @@
         <section class="login-panel" aria-label="登入選項">
             <h2>開始使用</h2>
             <p>使用 Google 帳號登入特殊選才資訊平台</p>
-            <button class="google-login" type="button">
+            <button id="google-login-button" class="google-login" type="button">
                 <span class="google-icon" aria-hidden="true">G</span>
                 使用 Google 帳號登入
             </button>
+            <p id="login-status" class="login-status" role="status" hidden></p>
             <div class="login-divider"><span>安全又方便</span></div>
             <p class="login-note">登入即表示你同意遵守平台使用規範。Google 登入功能將於系統串接完成後啟用。</p>
         </section>
     </main>
 
     <footer class="site-footer"><div class="container">臺北市立景美女子高級中學</div></footer>
+    <script type="module" src="../../js/login.js"></script>
 </body>
 </html>

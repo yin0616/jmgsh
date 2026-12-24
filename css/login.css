@@ -41,6 +41,7 @@
 
 .google-login:hover { background: #f8f9fa; border-color: #9aa1ad; }
 .google-icon { display: grid; width: 20px; height: 20px; place-items: center; font-size: 1.1rem; font-weight: 900; }
+.login-status { margin: 14px 0 0; padding: 10px 12px; color: #695600; background: #fff8cc; border: 1px solid #ead36b; font-size: .82rem; line-height: 1.5; }
 
 .login-divider { display: flex; align-items: center; gap: 12px; margin: 22px 0; color: #a0a7b2; font-size: .78rem; }
 .login-divider::before, .login-divider::after { height: 1px; flex: 1; content: ""; background: var(--color-border); }
